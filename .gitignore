@@ -1,0 +1,18 @@
+# Playwright generated files
+**/test-results/
+**/playwright-report/
+**/playwright/.cache/
+
+# Node.js
+**/node_modules/
+
+# Python
+**/__pycache__/
+**/*.pyc
+**/.venv/
+**/venv/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
