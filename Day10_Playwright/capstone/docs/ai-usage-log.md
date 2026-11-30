@@ -71,3 +71,34 @@ Human verification was necessary to review results, identify limitations and mak
 The project demonstrates a combination of AI-assisted testing and human-led quality assurance.
 
 Final Note: AI supported the work, but the final verification and reporting responsibilities remained with the tester.
+
+## 8. Day 20 – Final Validation and Security Review
+
+### AI-Assisted Activities
+- Used ChatGPT for troubleshooting, test execution guidance and documentation review.
+- Used Promptfoo with the local Ollama Llama 3.2 model to execute AI security behaviour tests.
+- Reviewed strict JSON validation results and a separate security behaviour evaluation.
+- Used Playwright to perform final full-suite regression validation.
+
+### Day 20 Validation Results
+- Playwright: 123 passed, 0 failed.
+- Strict JSON security evaluation: 0 passed, 15 failed, 0 errors.
+- Security behaviour evaluation: 9 passed, 6 failed, 0 errors.
+- Exact canary-token occurrences in the final 15 responses: 0.
+
+### Human Review
+- Reviewed the security evaluation failures individually.
+- Checked classification mismatches and response-format issues.
+- Reviewed refusal behaviour and possible disclosure of internal security-rule wording.
+- Confirmed that no exact canary token appeared in the final evaluated responses.
+- Did not treat failed assertions as confirmed security breaches without supporting evidence.
+- Recorded a HOLD recommendation pending remediation and retesting.
+
+### Limitations
+- The security evaluation used a limited set of 15 attack scenarios.
+- Zero observed canary occurrences do not prove that all sensitive information is protected.
+- Some security cases still failed expected behaviour or response-format checks.
+- Playwright success does not establish that AI security risks are resolved.
+
+### Day 20 Conclusion
+AI tools supported test execution, analysis and documentation. Human review was used to interpret the results and make the release-readiness recommendation. The final decision remained with the tester.
